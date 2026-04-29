@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – Ahmat</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav-bar">
+    <a href="index.html" class="logo">A<span>.</span></a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="apropos.html">À Propos</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <button class="nav-cta" onclick="location.href='contact.html'">Me contacter</button>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="hero-bg">
+        <div class="blob blob-2" style="opacity:.12"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="page-hero-content" style="animation: fadeUp .7s ease both;">
+        <span class="page-tag">Travaillons ensemble</span>
+        <h1>Me Contacter</h1>
+        <p>Vous avez un projet, une opportunité ou une question ? N'hésitez pas à m'écrire — je réponds sous 24h.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT LAYOUT -->
+    <section class="contact-layout" style="animation: fadeUp .7s .1s ease both;">
+
+      <!-- LEFT: INFO -->
+      <div class="contact-info">
+        <div>
+          <h2>Restons en contact</h2>
+          <p>
+            Je suis disponible pour des <strong style="color:var(--text)">collaborations académiques</strong>,
+            des <strong style="color:var(--text)">stages</strong>, des <strong style="color:var(--text)">projets freelance</strong>
+            ou simplement pour échanger sur la tech.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon">📧</div>
+          <div class="cc-body">
+            <div class="cc-label">Email</div>
+            <div class="cc-value">ahmat@tchad.dev</div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon">📍</div>
+          <div class="cc-body">
+            <div class="cc-label">Localisation</div>
+            <div class="cc-value">N'Djaména, Tchad 🇹🇩</div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon">🎓</div>
+          <div class="cc-body">
+            <div class="cc-label">Institution</div>
+            <div class="cc-value">ENASTIC – L3 Génie Logiciel</div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="cc-icon">🏦</div>
+          <div class="cc-body">
+            <div class="cc-label">Startup</div>
+            <div class="cc-value">TCHAD PAY – CTO & Co-fondateur</div>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-size:.8rem; color:var(--muted); margin-bottom:.75rem;">Retrouvez-moi sur les réseaux professionnels</p>
+          <div class="socials-row">
+            <a href="#" class="social-btn">
+              <span>💼</span> LinkedIn
+            </a>
+            <a href="#" class="social-btn">
+              <span>🐱</span> GitHub
+            </a>
+            <a href="#" class="social-btn">
+              <span>🐦</span> Twitter/X
+            </a>
+            <a href="#" class="social-btn">
+              <span>📘</span> Facebook
+            </a>
+          </div>
+        </div>
+
+        <!-- DISPONIBILITE -->
+        <div style="background:rgba(108,99,255,.08); border:1px solid rgba(108,99,255,.25); border-radius:var(--radius-sm); padding:1.25rem;">
+          <div style="display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem;">
+            <span style="width:10px;height:10px;border-radius:50%;background:#4caf50;display:inline-block;box-shadow:0 0 6px #4caf50;"></span>
+            <span style="font-weight:600;font-size:.9rem;">Disponible</span>
+          </div>
+          <p style="font-size:.82rem;color:var(--muted);">Actuellement disponible pour des projets freelance, stages et collaborations académiques.</p>
+        </div>
+      </div>
+
+      <!-- RIGHT: FORM -->
+      <div class="contact-form">
+        <div class="form-title">✉️ Envoyer un message</div>
+
+        <div id="formContent">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="prenom">Prénom *</label>
+              <input type="text" id="prenom" placeholder="Votre prénom" required />
+            </div>
+            <div class="form-group">
+              <label for="nom">Nom *</label>
+              <input type="text" id="nom" placeholder="Votre nom" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" placeholder="votre@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="sujet">Sujet *</label>
+            <select id="sujet">
+              <option value="">— Choisissez un sujet —</option>
+              <option value="collaboration">Collaboration académique</option>
+              <option value="stage">Offre de stage / emploi</option>
+              <option value="freelance">Projet freelance</option>
+              <option value="startup">TCHAD PAY / Fintech</option>
+              <option value="autre">Autre</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" rows="6" placeholder="Décrivez votre projet ou votre demande..." required></textarea>
+          </div>
+
+          <button class="btn-submit" onclick="handleSubmit()">
+            Envoyer le message →
+          </button>
+        </div>
+
+        <div class="form-success" id="formSuccess">
+          <div class="check">✅</div>
+          <h3 style="font-family:var(--font-h);margin-bottom:.5rem;">Message envoyé !</h3>
+          <p>Merci pour votre message. Je vous répondrai dans les 24 heures.</p>
+          <button onclick="resetForm()" style="margin-top:1.5rem;padding:.6rem 1.5rem;background:var(--accent);border:none;border-radius:50px;color:#fff;font-family:var(--font-b);cursor:pointer;font-size:.9rem;">
+            Envoyer un autre message
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAP PLACEHOLDER -->
+    <section style="padding:0 5vw 6rem; animation: fadeUp .7s .3s ease both;">
+      <div style="
+        background:var(--card-bg);
+        border:1px solid var(--border);
+        border-radius:var(--radius);
+        padding:3rem;
+        text-align:center;
+        position:relative;
+        overflow:hidden;
+      ">
+        <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 50%, rgba(108,99,255,.06) 0%, transparent 70%);"></div>
+        <div style="position:relative;z-index:1;">
+          <div style="font-size:3rem;margin-bottom:1rem;">🗺️</div>
+          <h3 style="font-family:var(--font-h);font-size:1.3rem;margin-bottom:.5rem;">N'Djaména, Tchad</h3>
+          <p style="color:var(--muted);font-size:.9rem;">Capitale de la République du Tchad · UTC+1</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Ahmat · Conçu avec passion à N'Djaména 🇹🇩</p>
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="apropos.html">À Propos</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <script>
+    function handleSubmit() {
+      const prenom = document.getElementById('prenom').value.trim();
+      const email  = document.getElementById('email').value.trim();
+      const msg    = document.getElementById('message').value.trim();
+
+      if (!prenom || !email || !msg) {
+        alert('Veuillez remplir les champs obligatoires (*).');
+        return;
+      }
+
+      document.getElementById('formContent').style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    }
+
+    function resetForm() {
+      document.getElementById('prenom').value = '';
+      document.getElementById('nom').value = '';
+      document.getElementById('email').value = '';
+      document.getElementById('sujet').value = '';
+      document.getElementById('message').value = '';
+      document.getElementById('formContent').style.display = 'block';
+      document.getElementById('formSuccess').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>

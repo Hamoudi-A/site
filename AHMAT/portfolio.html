@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio & CV – Ahmat</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="nav-bar">
+    <a href="index.html" class="logo">A<span>.</span></a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="apropos.html">À Propos</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-cta" onclick="location.href='contact.html'">Me contacter</button>
+  </header>
+
+  <main>
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="hero-bg">
+        <div class="blob blob-1" style="background:var(--accent2)"></div>
+        <div class="grid-overlay"></div>
+      </div>
+      <div class="page-hero-content" style="animation: fadeUp .7s ease both;">
+        <span class="page-tag">Portfolio & CV</span>
+        <h1>Mes Réalisations</h1>
+        <p>Projets académiques, systèmes d'information, applications web et infrastructures — une sélection de mes meilleures contributions.</p>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="portfolio-section" style="animation: fadeUp .7s .1s ease both;">
+      <h2>Projets clés</h2>
+
+      <div class="big-card" style="border-color:rgba(108,99,255,.4); background:rgba(108,99,255,.05);">
+        <div>
+          <div class="bc-label">🏆 Projet Phare · Fintech · Startup Académique</div>
+          <h3>TCHAD PAY – Plateforme de Paiement Unifiée</h3>
+          <p>
+            Plateforme fintech développée sous supervision académique à l'ENASTIC, visant à unifier les paiements numériques au Tchad.
+            Architecture en 5 modules de service (portefeuille, transfert, factures, marchands, historique).
+            Développement backend complet avec API REST, RBAC, gestion des transactions et interface web.
+            Résultat : application fonctionnelle + présentation de 15 slides pour les investisseurs.
+          </p>
+          <div class="bc-stack">
+            <span>Laravel 11</span><span>MySQL</span><span>API REST</span><span>PHP</span><span>HTML/CSS/JS</span><span>Bootstrap</span>
+          </div>
+        </div>
+        <span class="bc-badge">CTO</span>
+      </div>
+
+      <div class="big-card">
+        <div>
+          <div class="bc-label">Infrastructure · Virtualisation · Académique</div>
+          <h3>Déploiement VDI (Virtual Desktop Infrastructure)</h3>
+          <p>
+            Mise en place d'une infrastructure de bureau virtuel complète sur Ubuntu Desktop 24.04 avec VMware Workstation.
+            Stack : Apache Guacamole, KVM/libvirt, OpenLDAP, Tomcat 9, Nginx HTTPS reverse proxy.
+            Rapport Word + présentation PowerPoint premium livrés.
+          </p>
+          <div class="bc-stack">
+            <span>Ubuntu 24.04</span><span>KVM/libvirt</span><span>Guacamole</span><span>OpenLDAP</span><span>Nginx</span><span>Tomcat 9</span>
+          </div>
+        </div>
+        <span class="bc-badge">Virtualization</span>
+      </div>
+
+      <div class="big-card">
+        <div>
+          <div class="bc-label">Machine Learning · Python · IA</div>
+          <h3>4 Mini-Projets Machine Learning</h3>
+          <p>
+            Développement de 4 projets ML complets dans Jupyter/Anaconda :
+            (1) Régression logistique — prédiction binaire,
+            (2) Random Forest — classification,
+            (3) Naive Bayes — détection de spam,
+            (4) KNN — prédiction météo.
+            Code modulaire, rapports Word et LaTeX complets.
+          </p>
+          <div class="bc-stack">
+            <span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>Jupyter</span><span>Anaconda</span><span>Matplotlib</span>
+          </div>
+        </div>
+        <span class="bc-badge">ML / IA</span>
+      </div>
+
+      <div class="big-card">
+        <div>
+          <div class="bc-label">Java EE · Système de Gestion · Web App</div>
+          <h3>BiblioSmart – Système de Gestion de Bibliothèque</h3>
+          <p>
+            Application de gestion de bibliothèque en Java EE sous Eclipse, avec interface web complète.
+            Gestion des livres, emprunts, retours, utilisateurs. Navigation des conflits javax/jakarta
+            liés à Tomcat 10.1/11. Rapport LaTeX avec front matter et diagrammes TikZ.
+          </p>
+          <div class="bc-stack">
+            <span>Java EE</span><span>Tomcat</span><span>JSP/Servlet</span><span>MySQL</span><span>Eclipse</span><span>LaTeX</span>
+          </div>
+        </div>
+        <span class="bc-badge">Java EE</span>
+      </div>
+
+      <div class="big-card">
+        <div>
+          <div class="bc-label">Laravel · PHP · Système d'Information</div>
+          <h3>Système de Gestion de CV Étudiants</h3>
+          <p>
+            Application Laravel 11 avec 13 tables de base de données, contrôle d'accès basé sur les rôles (RBAC),
+            génération automatique de CV en PDF. Développé pour le cours IA/ML du Dr. Ali Ouchar.
+            Déployé sur Ubuntu 24.04 avec PHP PPA et Composer.
+          </p>
+          <div class="bc-stack">
+            <span>Laravel 11</span><span>PHP 8</span><span>MySQL</span><span>RBAC</span><span>DomPDF</span><span>Ubuntu</span>
+          </div>
+        </div>
+        <span class="bc-badge">Laravel</span>
+      </div>
+
+      <div class="big-card">
+        <div>
+          <div class="bc-label">Cybersécurité · Honeypot · Recherche</div>
+          <h3>Projet Honeypot – Cowrie + ELK Stack</h3>
+          <p>
+            Projet de thèse en cybersécurité : déploiement d'un honeypot SSH/Telnet avec Cowrie
+            sur Ubuntu Desktop, analyse des attaques avec la stack ELK (Elasticsearch, Logstash, Kibana),
+            Kali Linux comme VM attaquante. Environnement VMware Workstation (8 GB RAM).
+          </p>
+          <div class="bc-stack">
+            <span>Cowrie</span><span>ELK Stack</span><span>Kali Linux</span><span>VMware</span><span>Ubuntu</span>
+          </div>
+        </div>
+        <span class="bc-badge">Sécurité</span>
+      </div>
+    </section>
+
+    <!-- CV SECTION -->
+    <section class="portfolio-section" style="margin-top:-2rem;">
+      <h2>Curriculum Vitæ</h2>
+      <div class="cv-section">
+        <div class="cv-grid">
+          <div class="cv-col">
+            <h4>🎓 Formation</h4>
+            <div class="cv-entry">
+              <div class="cv-entry-title">L3 Informatique / Génie Logiciel</div>
+              <div class="cv-entry-sub">ENASTIC – N'Djaména, Tchad</div>
+              <div class="cv-entry-date">2022 – Présent</div>
+            </div>
+            <div class="cv-entry">
+              <div class="cv-entry-title">Baccalauréat Série C</div>
+              <div class="cv-entry-sub">Lycée – N'Djaména, Tchad</div>
+              <div class="cv-entry-date">2022</div>
+            </div>
+
+            <h4 style="margin-top:1.5rem;">🌐 Langues</h4>
+            <div class="cv-entry">
+              <div class="cv-entry-title">Français</div>
+              <div class="cv-entry-sub">Langue de travail – Courant</div>
+            </div>
+            <div class="cv-entry">
+              <div class="cv-entry-title">Arabe</div>
+              <div class="cv-entry-sub">Langue maternelle – Natif</div>
+            </div>
+            <div class="cv-entry">
+              <div class="cv-entry-title">Anglais</div>
+              <div class="cv-entry-sub">Technique – Intermédiaire</div>
+            </div>
+          </div>
+
+          <div class="cv-col">
+            <h4>💼 Expériences</h4>
+            <div class="cv-entry">
+              <div class="cv-entry-title">CTO & Co-fondateur – TCHAD PAY</div>
+              <div class="cv-entry-sub">Startup Fintech académique · Architecture, développement backend, supervision technique</div>
+              <div class="cv-entry-date">2024 – Présent</div>
+            </div>
+            <div class="cv-entry">
+              <div class="cv-entry-title">Développeur Backend – Projets Académiques</div>
+              <div class="cv-entry-sub">ENASTIC · Laravel, Java EE, Python ML, Linux Admin</div>
+              <div class="cv-entry-date">2022 – Présent</div>
+            </div>
+            <div class="cv-entry">
+              <div class="cv-entry-title">Développeur WordPress – Clinique Médicale</div>
+              <div class="cv-entry-sub">Site vitrine médical sur serveur local · Astra + Elementor</div>
+              <div class="cv-entry-date">2025</div>
+            </div>
+
+            <h4 style="margin-top:1.5rem;">🏆 Certifications & Modules</h4>
+            <div class="cv-entry">
+              <div class="cv-entry-title">Développement Web – HTML/CSS/JS</div>
+              <div class="cv-entry-sub">ENASTIC, Module Développement Web 1</div>
+            </div>
+            <div class="cv-entry">
+              <div class="cv-entry-title">Administration Linux & Réseaux</div>
+              <div class="cv-entry-sub">ENASTIC, Labs Cisco, OpenSSH, iptables</div>
+            </div>
+            <div class="cv-entry">
+              <div class="cv-entry-title">Machine Learning & IA</div>
+              <div class="cv-entry-sub">ENASTIC, Cours Dr. Ali Ouchar</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Ahmat · Conçu avec passion à N'Djaména 🇹🇩</p>
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="apropos.html">À Propos</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+</body>
+</html>
